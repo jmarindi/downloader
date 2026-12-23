@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+downloads/
+urls.txt
+# cookies hold your logins: never commit them
+*cookies*.txt
